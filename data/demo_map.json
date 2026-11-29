@@ -1,0 +1,3 @@
+{"call_good":        {"name": "Хороший_.mp3",            "audio": "good.mp3"},
+ "call_address":     {"name": "Трактовка_адреса_.mp3",   "audio": "address.mp3"},
+ "call_after_promo": {"name": "Стоимость_после_акции_.mp3", "audio": "after_promo.mp3"}}

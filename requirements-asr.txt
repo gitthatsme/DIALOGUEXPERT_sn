@@ -1,0 +1,4 @@
+# Необязательно: расшифровка MP3; для ноутбука без GPU удобнее Google Colab (colab/transcribe_colab.ipynb).
+faster-whisper>=1.1.0,<2
+# PyAV 19 ломает декодирование в ряде комбинаций faster-whisper; держим совместимую ветку.
+av<19

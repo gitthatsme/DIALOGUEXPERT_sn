@@ -1,0 +1,69 @@
+{
+ "viewed": "2026-11-28",
+ "page": "https://skynet.ru/internet/tarify/",
+ "amounts": [
+  {
+   "amount": 325,
+   "label": "«Хочу СкайНэт 100», акция: 325 ₽/мес",
+   "kind": "promo_month",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "акция действует по ограниченному списку адресов"
+  },
+  {
+   "amount": 575,
+   "label": "«Хочу СкайНэт 400», акция: 575 ₽/мес",
+   "kind": "promo_month",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "акция действует по ограниченному списку адресов"
+  },
+  {
+   "amount": 540,
+   "label": "«Хочу СкайНэт 1000», акция: 540 ₽/мес",
+   "kind": "promo_month",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "акция действует по ограниченному списку адресов"
+  },
+  {
+   "amount": 700,
+   "label": "T-100 / T-250: от 700 ₽/мес",
+   "kind": "from_price",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "на сайте «от»: точная цена зависит от адреса и срока абонемента"
+  },
+  {
+   "amount": 850,
+   "label": "T-400 / T-500 (скидка 50%): от 850 ₽/мес",
+   "kind": "from_price",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "на сайте «от»: точная цена зависит от адреса и срока абонемента"
+  },
+  {
+   "amount": 1000,
+   "label": "T-800 / T-1000 (скидка 50%): от 1000 ₽/мес",
+   "kind": "from_price",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "на сайте «от»: точная цена зависит от адреса и срока абонемента"
+  },
+  {
+   "amount": 1300,
+   "label": "Акция 100 Мбит на 4 мес: 325 ₽ × 4",
+   "kind": "derived",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "расчётное значение, на сайте не указано"
+  },
+  {
+   "amount": 2300,
+   "label": "Акция 400 Мбит на 4 мес: 575 ₽ × 4",
+   "kind": "derived",
+   "source": "https://skynet.ru/internet/tarify/",
+   "note": "расчётное значение, на сайте не указано"
+  },
+  {
+   "amount": 3500,
+   "label": "Роутер (продажа)",
+   "kind": "equipment",
+   "source": "https://sankt-peterburg.gigaboom.ru/providers/skynet/tariffs",
+   "note": "агрегатор, подтвердить на skynet.ru"
+  }
+ ]
+}

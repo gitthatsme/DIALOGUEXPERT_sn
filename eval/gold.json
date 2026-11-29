@@ -1,0 +1,3 @@
+{"call_after_promo": {"expected": [{"type": "unanswered_question", "t": 109, "audio_onset": 109.8}], "color": "red"},
+ "call_address":     {"expected": [{"type": "address_in_question", "t": 53, "audio_onset": 53.9, "possibly_false": true}], "color": "orange"},
+ "call_good":        {"expected": [], "color": "green"}}

@@ -1,0 +1,261 @@
+{
+ "clean_outbound": {
+  "split": "dev",
+  "expect": [],
+  "color": "green"
+ },
+ "clean_inbound": {
+  "split": "dev",
+  "expect": [],
+  "color": "green"
+ },
+ "clean_renewal": {
+  "split": "dev",
+  "expect": [],
+  "color": "green"
+ },
+ "unanswered_price": {
+  "split": "dev",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red"
+ },
+ "late_answer": {
+  "split": "dev",
+  "expect": [],
+  "color": "green",
+  "minor": [
+   "late_answer"
+  ]
+ },
+ "no_address": {
+  "split": "dev",
+  "expect": [
+   "address_missing"
+  ],
+  "color": "orange"
+ },
+ "rude": {
+  "split": "dev",
+  "expect": [
+   "rudeness"
+  ],
+  "color": "orange"
+ },
+ "no_needs": {
+  "split": "dev",
+  "expect": [
+   "script_step_missing"
+  ],
+  "color": "orange"
+ },
+ "no_visit_no_bye": {
+  "split": "dev",
+  "expect": [
+   "script_step_missing"
+  ],
+  "color": "orange",
+  "minor": [
+   "script_step_missing"
+  ]
+ },
+ "unanswered_rent": {
+  "split": "dev",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "orange"
+ },
+ "after_promo_rephrased": {
+  "split": "dev",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red"
+ },
+ "h_clean_inbound": {
+  "split": "holdout",
+  "expect": [],
+  "color": "green"
+ },
+ "h_unanswered_after_promo": {
+  "split": "holdout",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red",
+  "minor": [
+   "late_answer"
+  ]
+ },
+ "h_rude_unlisted": {
+  "split": "holdout",
+  "expect": [
+   "rudeness"
+  ],
+  "color": "orange"
+ },
+ "h_address_partial": {
+  "split": "holdout",
+  "expect": [
+   "address_in_question"
+  ],
+  "color": "orange"
+ },
+ "h_clean_renewal": {
+  "split": "holdout",
+  "expect": [],
+  "color": "green"
+ },
+ "h_unanswered_terms": {
+  "split": "holdout",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "orange"
+ },
+ "h2_clean_outbound": {
+  "split": "holdout2",
+  "expect": [],
+  "color": "green"
+ },
+ "h2_clean_inbound": {
+  "split": "holdout2",
+  "expect": [],
+  "color": "green"
+ },
+ "h2_unanswered_equipment": {
+  "split": "holdout2",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "orange"
+ },
+ "h2_address_statement": {
+  "split": "holdout2",
+  "expect": [],
+  "color": "green",
+  "note": "разметка исправлена: адрес подтверждён клиентом в итоговом резюме"
+ },
+ "h2_after_promo_phrase": {
+  "split": "holdout2",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red"
+ },
+ "h2_clean_thanks_midcall": {
+  "split": "holdout2",
+  "expect": [],
+  "color": "green"
+ },
+ "h3_clean_colloquial": {
+  "split": "holdout3",
+  "expect": [],
+  "color": "green"
+ },
+ "h3_unanswered_phrase": {
+  "split": "holdout3",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red"
+ },
+ "h3_clean_renewal_question": {
+  "split": "holdout3",
+  "expect": [],
+  "color": "green"
+ },
+ "h3_late_three": {
+  "split": "holdout3",
+  "expect": [],
+  "color": "green",
+  "minor": [
+   "late_answer"
+  ]
+ },
+ "h3_clean_decline": {
+  "split": "holdout3",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_clean_inbound_polite": {
+  "split": "holdout4",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_clean_outbound_family": {
+  "split": "holdout4",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_clean_inbound_slang": {
+  "split": "holdout4",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_clean_readback": {
+  "split": "holdout4",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_clean_renewal_polite": {
+  "split": "holdout4",
+  "expect": [],
+  "color": "green"
+ },
+ "h4_no_needs": {
+  "split": "holdout4",
+  "expect": [
+   "script_step_missing"
+  ],
+  "color": "orange"
+ },
+ "h4_no_visit": {
+  "split": "holdout4",
+  "expect": [
+   "script_step_missing"
+  ],
+  "color": "orange"
+ },
+ "h5_clean_formal": {
+  "split": "holdout5",
+  "expect": [],
+  "color": "green"
+ },
+ "h5_clean_inbound_short": {
+  "split": "holdout5",
+  "expect": [],
+  "color": "green"
+ },
+ "h5_clean_fast": {
+  "split": "holdout5",
+  "expect": [],
+  "color": "green"
+ },
+ "h5_clean_renewal_terse": {
+  "split": "holdout5",
+  "expect": [],
+  "color": "green"
+ },
+ "h5_clean_objection": {
+  "split": "holdout5",
+  "expect": [],
+  "color": "green"
+ },
+ "h5_no_address": {
+  "split": "holdout5",
+  "expect": [
+   "address_missing"
+  ],
+  "color": "orange"
+ },
+ "h5_unanswered_after_promo": {
+  "split": "holdout5",
+  "expect": [
+   "unanswered_question"
+  ],
+  "color": "red"
+ }
+}
